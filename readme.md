@@ -1,4 +1,3 @@
-
 Switching to **Go + MongoDB** changes the backend's shape more than it might seem. With PostgreSQL and Prisma, you had foreign keys and cascade deletes; MongoDB has neither. Your Go code must own referential integrity, transactional deletion, and schema validation explicitly. The good news: MongoDB's document model is a natural fit for resumes (structured JSON), and Go's concurrency model makes the API lean and fast.
 
 Here is the backend plan rebuilt for Go + MongoDB, keeping client-side PDF rendering in Next.js.
@@ -427,3 +426,5 @@ Return structured validation errors (`{ "error": { "code": "INVALID_FIELD", "fie
 - [ ] **Health endpoint** pings MongoDB (`client.Ping`) and Redis before returning `200`.
 
 The Go + MongoDB combination removes the ORM layer entirely—you write the queries, and you own the integrity guarantees that Prisma previously gave you for free. That is more code, but it is also more predictable: every cascade, every concurrency check, and every projection is visible in your handlers rather than hidden in a migration file. For a resume builder where data integrity and privacy are the product, that visibility is an advantage.
+
+git ppush
