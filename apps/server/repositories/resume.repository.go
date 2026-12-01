@@ -49,7 +49,7 @@ func (r *ResumeRepository) Create(
 	ctx context.Context,
 	resume *models.Resume,
 ) error {
-	_, err := r.Collection.InsertOne(ctx,resume)
+	_, err := r.Collection.InsertOne(ctx, resume)
 	return err
 
 }

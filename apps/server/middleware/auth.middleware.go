@@ -3,9 +3,7 @@ package middleware
 import (
 	"net/http"
 	"strings"
-
 	"resume-maker/utils"
-
 	"github.com/gin-gonic/gin"
 )
 
