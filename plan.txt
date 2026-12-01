@@ -1,0 +1,31 @@
+7. Development roadmap
+We'll implement the project in this order:
+1. Phase 1 — Project setup
+   
+   Go, Gin, MongoDB connection, React and SCSS.
+   Current phase
+2. Phase 2 — Backend architecture
+   
+   Config, database connection, health API, routes, middleware and error handling.
+3. Phase 3 — Authentication
+   
+   Register, login, JWT, refresh tokens and protected routes.
+4. Phase 4 — Resume management
+   
+   Create, update, delete and retrieve resumes.
+5. Phase 5 — Resume editor
+   
+   Dynamic form, live preview and template selection.
+6. Phase 6 — PDF generation
+   
+   Professional PDF export and storage.
+7. Phase 7 — SaaS features
+   
+   AI assistant, subscriptions, payments and admin dashboard.
+
+
+
+
+
+
+   npx shadcn@latest init --preset b3bXyzXTto --template next --pointer
